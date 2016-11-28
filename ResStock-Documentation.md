@@ -1,6 +1,3 @@
-OpenStudio-ResStock Documentation
-=================================
-
 ResStock, built on the [OpenStudio platform](http://openstudio.net), is a project geared at modeling the residential building stock for, e.g., national, regional, or local analysis. 
 
 ResStock is unique in the high level of granularity used to represent the diversity of housing stock characteristics and climates across the contiguous United States. ResStock brings together the use of large public and private data sets, statistical sampling, detailed sub-hourly building energy simulations, and high-performance computing resources.
