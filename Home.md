@@ -9,20 +9,20 @@ ResStock is unique in the high level of granularity used to represent the divers
 This ResStock repository includes project files that are used to run simulations for, e.g., the entire national housing stock and evaluate example efficiency upgrades. Currently the execution of these projects requires command line access.
 
 See the [Getting Started](Getting Started) section for more information on:
- * [Setup](Getting Started#Setup)
- * [Running Simulations](Getting Started#Running Simulations)
- * [Defining Efficiency Upgrades](Getting Started#Defining Efficiency Upgrades)
- * [Viewing/Downloading Results](Getting Started#Viewing/Downloading Results)
+ * [Setup](Getting Started#setup)
+ * [Running Simulations](Getting Started#running-simulations)
+ * [Defining Efficiency Upgrades](Getting Started#defining-efficiency-upgrades)
+ * [Viewing/Downloading Results](Getting Started#viewingdownloading-results)
 
 ## Methodology
 
 The ResStock methodology generally involves the following steps:
- 1. [Housing Stock Characterization](Methodology#Housing Stock Characterization) - Hierarchical structure of conditional probability tables that define more than 100 components of a building, as synthesized from multiple data sources.
- 2. [Statistical Sampling](Methodology#Statistical Sampling) - Sampling technique that constructs homes, representative of the residential building stock, from the building components' probability tables.
- 3. [Baseline Building Simulations](Methodology#Baseline Building Simulations) - Detailed sub-hourly annual EnergyPlus building energy simulations run on cloud computing.
- 4. [Validation](Methodology#Validation) - Comparison of modeled energy to established data sources of residential building consumption.
- 5. [Efficiency Upgrade Simulations](Methodology#Efficiency Upgrade Simulations) - Efficiency upgrades, defined for the appropriate subset of the housing stock.
- 6. [Technical and Economic Potential Calculations](Methodology#Technical and Economic Potential Calculations) - Calculations of technical potential (i.e., aggregate annual savings in all homes to which an upgrade applies) and economic potential (i.e., aggregate annual savings in the subset of homes that pass a cost-effectiveness threshold).
+ 1. [Housing Stock Characterization](Methodology#housing-stock-characterization) - Hierarchical structure of conditional probability tables that define more than 100 components of a building, as synthesized from multiple data sources.
+ 2. [Statistical Sampling](Methodology#statistical-sampling) - Sampling technique that constructs homes, representative of the residential building stock, from the building components' probability tables.
+ 3. [Baseline Building Simulations](Methodology#baseline-building-simulations) - Detailed sub-hourly annual EnergyPlus building energy simulations run on cloud computing.
+ 4. [Validation](Methodology#validation) - Comparison of modeled energy to established data sources of residential building consumption.
+ 5. [Efficiency Upgrade Simulations](Methodology#efficiency-upgrade-simulations) - Efficiency upgrades, defined for the appropriate subset of the housing stock.
+ 6. [Technical and Economic Potential Calculations](Methodology#technical-and-economic-potential-calculations) - Calculations of technical potential (i.e., aggregate annual savings in all homes to which an upgrade applies) and economic potential (i.e., aggregate annual savings in the subset of homes that pass a cost-effectiveness threshold).
 
 Please see the [Methodology](Methodology) section for more information on these areas.
 
