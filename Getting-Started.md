@@ -1,10 +1,10 @@
 Getting Started
 ===============
 
- * [Setup](#Setup)
- * [Running Simulations](#Running Simulations)
- * [Defining Efficiency Upgrades](#Defining Efficiency Upgrades)
- * [Viewing/Downloading Results](#Viewing/Downloading Results)
+ * [Setup](#setup)
+ * [Running Simulations](#running-simulations)
+ * [Defining Efficiency Upgrades](#defining-efficiency-upgrades)
+ * [Viewing/Downloading Results](#viewingdownloading-results)
 
 ## Setup
 
