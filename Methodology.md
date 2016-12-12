@@ -8,34 +8,32 @@ The ResStock methodology generally involves the following steps:
 [3. Baseline Building Simulations](#baseline-building-simulations)  
 [4. Validation/Calibration](#validation)  
 [5. Efficiency Upgrade Simulations](#efficiency-upgrade-simulations)  
-[6. Technical and Economic Potential Calculations](#technical-and-economic-potential-calculations)  
+[6. FUTURE: Visualizations and Reports](#visualizations-and-reports)  
 
- ## 1. Housing Stock Characterization
+## 1. Housing Stock Characterization
  
- Hierarchical structure of conditional probability tables that define more than 100 components of a building, as synthesized from multiple data sources.
- TODO
+Multiple data sources for building characteristics (e.g., [EIA RECS](http://www.eia.gov/consumption/residential/), [RBSA](http://neea.org/resource-center/regional-data-resources/residential-building-stock-assessment), [NAHB](http://www.homeinnovation.com/trends_and_reports/data/new_construction), [ACS](https://www.census.gov/programs-surveys/acs/)) have been combined into conditional probability distributions for, e.g., location, vintage, equipment types and efficiency levels, envelope insulation levels, etc.
  
- ## 2. Statistical Sampling
+For example, there may be probability distributions of wall insulation R-values that are specific to each location/vintage of home.
  
- Sampling technique that constructs homes, representative of the residential building stock, from the building components' probability tables.
- TODO
+Conditional probability distribution files can be found for conditional probability distributions for [National](https://github.com/NREL/OpenStudio-ResStock/tree/master/resources/inputs/national) and [Pacific Northwest](https://github.com/NREL/OpenStudio-ResStock/tree/master/resources/inputs/pnw) analyses.
  
- ## 3. Baseline Building Simulations
+## 2. Statistical Sampling
+
+A sampling technique is applied to the conditional probability distributions to generate thousands (up to hundreds of thousands) of OpenStudio building models via [OpenStudio measures](http://nrel.github.io/OpenStudio-user-documentation/getting_started/about_measures/). These building models are used to represent the existing housing stock.
  
- Detailed sub-hourly annual EnergyPlus building energy simulations run on cloud computing.
- TODO
+## 3. Baseline Building Simulations
  
- ## 4. Validation/Calibration
+OpenStudio models are run through DOE's flagship [EnergyPlus simulation engine](http://energyplus.net) via [Amazon cloud](https://aws.amazon.com) or other computing resources. Sub-hourly EnergyPlus simulations are used that describe all components of the building (space heating/cooling, water heating, lighting, appliances, plug loads, etc.).
  
- Comparison of modeled energy to established data sources of residential building consumption.
- TODO
+## 4. Validation/Calibration
  
- ## 5. Efficiency Upgrade Simulations
+Modeled energy results for the baseline building simulations are compared to established data sources of residential building consumption. Investigation of discrepancies can lead to further refinement of housing characteristic inputs, improvements to EnergyPlus technology models, bug fixes, and/or model calibration.
+  
+## 5. Efficiency Upgrade Simulations
  
- Efficiency upgrades, defined for the appropriate subset of the housing stock.
- TODO
+Upgrade measures or packages can be applied to subsets of the housing stock (e.g., add insulation to only those homes with empty cavity walls or install ductless heat pumps only to those homes with electric baseboard heating) based on OpenStudio measures and user-specified logic.
  
- ## 6. Technical and Economic Potential Calculations
+## 6. FUTURE: Visualizations and Reports
  
- Calculations of technical potential (i.e., aggregate annual savings in all homes to which an upgrade applies) and economic potential (i.e., aggregate annual savings in the subset of homes that pass a cost-effectiveness threshold).
- TODO
+A number of tabular reports, output visualizations (e.g., geographic maps, heat maps, supply curves), or other calculations (e.g., economic potential) can be obtained.

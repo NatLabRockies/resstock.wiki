@@ -29,9 +29,8 @@ Upon issuing this command, ResStock will:
  1. **Spin up the Amazon instances.** The number/type of instances can be defined in the Setup tab of, e.g., [projects/resstock_national.xlsx](https://github.com/NREL/OpenStudio-ResStock/blob/master/projects/resstock_national.xlsx). This step can take 5 minutes or so.
  2. **Upload a zip file to Amazon.** The zip file includes the necessary OpenStudio measures, weather files, housing characteristics data, etc. This step will vary based on your upload speed. The zip file being uploaded is found in the .temp directory.
  3. **Initiate the running of simulations.**
- 4. **Provide a URL to view progress.** The URL will be something like ht<span>tp://ec2-XX-XX-XX-X.compute-1.amazonaws.com. The URL can also be obtained by getting the Public DNS of the OpenStudio-Server Amazon instance from the [AWS Management Console](https://aws.amazon.com/console/). Opening the URL in your browser provides real-time progress on the simulation process via the OpenStudio Cloud Management Console.
- 5. **Save Amazon key-pair files.** These files (e.g., ec2_server_key.pem and ec2_worker_key.pem in the ResStock directory) allow subsequent ResStock simulations to be run without having to spin up new Amazon instances if the previous instances have not been terminated, saving time.
- 6. **Declare success!**
+ 4. **Save Amazon key-pair files.** These files (e.g., ec2_server_key.pem and ec2_worker_key.pem in the ResStock directory) allow subsequent ResStock simulations to be run without having to spin up new Amazon instances if the previous instances have not been terminated, saving time.
+ 5. **Provide a URL to view progress.** The URL will be something like ht<span>tp://ec2-XX-XX-XX-X.compute-1.amazonaws.com. The URL can also be obtained by getting the Public DNS of the OpenStudio-Server Amazon instance from the [AWS Management Console](https://aws.amazon.com/console/). Opening the URL in your browser provides real-time progress on the simulation process via the OpenStudio Cloud Management Console.
 
 NOTE: After running simulations, always check the [AWS Management Console](https://aws.amazon.com/console/) to ensure that all instances have been terminated as expected.
 
@@ -47,7 +46,7 @@ The image below shows 1 or more rows (simulations) for each existing building in
 
 If all of the Measure/Package upgrades for a given row are 0, then this is the existing building simulation. If any upgrade is 1, this is the upgrade simulation for that existing building. A missing row (e.g., R13 Wall Insulation upgrade for Building 1) implies that the upgrade was not applicable.
 
-For each row, all housing characteristics (a subset shown in blue below) and end use simulation results (a subset shown in red below) are available.
+For each row, all housing characteristics (a subset shown in blue below) and simulation results (a subset shown in red below) are available. Simulation results include end use outputs, HVAC capacities, hours loads not met, etc.
 
 ![CSV results 2](images/results_csv2.png "CSV results disaggregated by columns")
 
