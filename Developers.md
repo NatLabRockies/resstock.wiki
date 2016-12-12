@@ -5,7 +5,7 @@ This documentation is intended for software developers and/or building energy an
 
  * [Repository File Structure](#repository-file-structure)
  * [Housing Characteristics](#housing-characteristics)
- * [New Parameters/Technologies](#new-parameters_technologies)
+ * [New Parameters/Technologies](#new-parameterstechnologies)
 
 ## Repository File Structure
 

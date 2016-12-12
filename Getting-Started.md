@@ -3,8 +3,8 @@ Getting Started
 
  * [Setup](#setup)
  * [Running Simulations](#running-simulations)
- * [Defining Efficiency Upgrade Scenarios](#defining-efficiency-upgrades-scenarios)
  * [Viewing/Downloading Results](#viewingdownloading-results)
+ * [Defining Efficiency Upgrade Scenarios](#defining-efficiency-upgrades-scenarios)
 
 ## Setup
 
