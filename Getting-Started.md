@@ -1,6 +1,3 @@
-Getting Started
-===============
-
  * [Setup](#setup)
  * [Running Simulations](#running-simulations)
  * [Viewing/Downloading Results](#viewingdownloading-results)

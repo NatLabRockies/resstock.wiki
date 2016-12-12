@@ -1,7 +1,4 @@
-Developers
-==========
-
-This documentation is intended for software developers and/or building energy analysts that want to modify or extend the capabilities of ResStock.
+Developer documentation is intended for software developers and/or building energy analysts that want to modify or extend the capabilities of ResStock.
 
  * [Repository File Structure](#repository-file-structure)
  * [Housing Characteristics](#housing-characteristics)

@@ -1,12 +1,9 @@
-Methodology
-===========
-
 The ResStock methodology generally involves the following steps:
  
 [1. Housing Stock Characterization](#1-housing-stock-characterization)  
 [2. Statistical Sampling](#2-statistical-sampling)  
 [3. Baseline Building Simulations](#3-baseline-building-simulations)  
-[4. Validation/Calibration](#4-validation)  
+[4. Validation/Calibration](#4-validationcalibration)  
 [5. Efficiency Upgrade Simulations](#5-efficiency-upgrade-simulations)  
 [6. FUTURE: Visualizations and Reports](#6-future-visualizations-and-reports)  
 
