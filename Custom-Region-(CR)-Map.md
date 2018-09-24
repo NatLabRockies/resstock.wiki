@@ -1,1 +1,0 @@
-[[/docs/source/images/custom_region_map.png]]
