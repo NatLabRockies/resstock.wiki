@@ -22,4 +22,4 @@ Run ```bundle exec rake integrity_check_resstock_<PROJECT_NAME>```, where ```<PR
 
 [[/images/bundle_exec_rake_integrity_check_resstock_national.png]]
 
-TODO: explain possible integrity check errors, updating options lookup, etc.
+TODO: explain possible integrity check errors. connect to section on updating options lookup.
