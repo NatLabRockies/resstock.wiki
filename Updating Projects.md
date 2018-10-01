@@ -1,6 +1,6 @@
 Once you have successfully run the rake tests described in [[Rake Tasks]], you are ready to update your PAT project(s) and run ResStock analyses.
 
-Because copying residential files from the OpenStudio-BEopt may have resulted in discrepancies between top-level measures and project-level measures, you will need to:
+Because copying residential files from the [OpenStudio-BEopt](https://github.com/NREL/OpenStudio-BEopt) may have resulted in discrepancies between top-level measures and project-level measures, you will need to:
 * [Check for Updates](#check-for-updates)
 * [Refresh Outputs](#refresh-outputs)
 
