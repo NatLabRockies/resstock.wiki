@@ -1,1 +1,0 @@
-![Custom Region (CR) Map](images/custom_region_map.png)
