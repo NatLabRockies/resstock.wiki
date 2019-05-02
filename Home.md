@@ -6,3 +6,5 @@ Other resources:
 
 * [[Custom Region (CR) Map]]
 * [[eGRID Subregion Map]]
+* [[Conventional Commits]]
+* [[Pull Requests]]
