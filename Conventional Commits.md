@@ -31,8 +31,18 @@ List of possible commit types and scope:
 * `<style>`: Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc)
 * `<test>`: Adding missing tests or correcting existing tests
 
-If the commit conforms to more than one commit type, then you should be making multiple commits.
+The first line of the commit message should be 72 characters or less. If the commit conforms to more than one commit type, then you should be making multiple commits.
 
 Examples of commit messages:
 
-TBD
+```
+fix: Adding Home Energy Saver (HES) data to the repository.
+
+These data was called out in rass.py but not added to the repository. To run the scripts in rass.py, the user still needs the RASS microdata (not provided in the repository).
+```
+
+```
+feat(projects): Auto generate Clothes Washer.tsv.
+
+This feature starts by loading the Clothes Dryer.tsv and determining the percentage of units with no clothes dryers (Option=None) by building type. Then it is assumed (the same as the national project that 35% of the clothes washers are standard washers and 65% are ENERGYSTAR washers). There values determined are copied to the corresponding column according to their Usage Level dependency (Low = 80%, Medium = 100%, High = 120%).
+```
