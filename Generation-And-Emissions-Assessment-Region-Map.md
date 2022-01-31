@@ -1,0 +1,1 @@
+[[images/generation_and_emissions_assessment_region_map.png]]
